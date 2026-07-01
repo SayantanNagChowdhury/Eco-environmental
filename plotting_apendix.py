@@ -125,7 +125,7 @@ if __name__ == '__main__':
             np.savez(filename, omegas=OMEGAS, mle_comm=mle_comm, mle_noncomm=mle_noncomm, theory_comm=theory_comm)
             omegas_plot = OMEGAS
             
-        axes[idx].axhline(theory_comm, color='k', linestyle='--', label='Analytical solution')
+        axes[idx].axhline(theory_comm, color='k', linestyle='--', label='Analytical solution ($H=B$)')
         axes[idx].plot(omegas_plot, mle_comm, 'b-', label='Numerical solution ($H=B$)')
         axes[idx].plot(omegas_plot, mle_noncomm, 'r-', label='Non-commutative ($H \\neq B$)')
         
